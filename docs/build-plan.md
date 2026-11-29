@@ -317,7 +317,7 @@ Every state shows an icon and a word, never colour alone. The mockups' grey seco
 
    | Time | Scene as made | What it proves |
    | --- | --- | --- |
-   | 0:00–0:18 | Map of the Philippines as Haiyan crosses Samar and Leyte past Tacloban. Cards: Super Typhoon Haiyan (Yolanda), 8 November 2013, more than 6,000 dead; in Tacloban, every victim studied had heard the typhoon was coming, but 88% did not understand the storm surge warning (Ching et al., WPSAR 2015); "They just didn't know what it meant." Then black, and the real iPhone in the dark showing its saved alert | Why plain words matter, and the app working with no signal |
+   | 0:00–0:18 | Map of the Philippines as Haiyan crosses Samar and Leyte past Tacloban. Cards: Super Typhoon Haiyan (Yolanda), 8 November 2013, more than 6,000 dead; in Tacloban, every victim studied had heard the typhoon was coming, but 88% did not understand the storm surge warning (Ching et al., WPSAR 2015). Then black, and the real iPhone in the dark showing its saved alert | Why plain words matter, and the app working with no signal |
    | 0:18–0:45 | The saved alert up close, then the officer's bulletin and the fact sheet read by code | Facts come from the source |
    | 0:45–1:20 | Gemini Nano drafts on the laptop; the checker blocks an invented "severe", and the retry passes | On-device AI, and why checking matters |
    | 1:20–1:41 | The officer approves and the alert lands on the phone; the cloud translates into Filipino and Cebuano, and the phone gets both tabs | Cloud for what Nano can't do |
