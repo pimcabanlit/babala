@@ -313,11 +313,11 @@ Every state shows an icon and a word, never colour alone. The mockups' grey seco
 
 ### Phase 6 — Video and submission (Nov 25–29)
 
-1. **Video**, made Nov 23–24 ahead of plan: 2:58.7, English, with Pim's voice-over, recorded on the hosted site on the laptop and the iPhone. Uploaded to YouTube on Nov 27. Re-cut on Nov 29 with a new opening on Super Typhoon Haiyan (Yolanda), in Pim's voice, and uploaded again as public: https://youtu.be/UkLjQiB6dEI, with the sources for both figures and chapters in the description. Everything after 0:18 is the same as the Nov 27 cut.
+1. **Video**, made Nov 23–24 ahead of plan: 2:58.7, English, with Pim's voice-over, recorded on the hosted site on the laptop and the iPhone. Uploaded to YouTube on Nov 27. Re-cut on Nov 29 with a new opening on Super Typhoon Haiyan (Yolanda), in Pim's voice, and uploaded again as public: https://youtu.be/2yxaSCQIqFM, with the sources for both figures and chapters in the description. Everything after 0:18 is the same as the Nov 27 cut. Uploaded once more the same day after Pim caught that the Tacloban line misstated the study: the opening sentence about the study is re-recorded and the card fixed to match it (every victim studied had heard the typhoon was coming, and 88% did not understand the storm surge warning).
 
    | Time | Scene as made | What it proves |
    | --- | --- | --- |
-   | 0:00–0:18 | Map of the Philippines as Haiyan crosses Samar and Leyte past Tacloban. Cards: Super Typhoon Haiyan (Yolanda), 8 November 2013, more than 6,000 dead; in Tacloban, 88% of the victims studied had been warned about the storm surge (Ching et al., WPSAR 2015); "They just didn't know what it meant." Then black, and the real iPhone in the dark showing its saved alert | Why plain words matter, and the app working with no signal |
+   | 0:00–0:18 | Map of the Philippines as Haiyan crosses Samar and Leyte past Tacloban. Cards: Super Typhoon Haiyan (Yolanda), 8 November 2013, more than 6,000 dead; in Tacloban, every victim studied had heard the typhoon was coming, but 88% did not understand the storm surge warning (Ching et al., WPSAR 2015). Then black, and the real iPhone in the dark showing its saved alert | Why plain words matter, and the app working with no signal |
    | 0:18–0:45 | The saved alert up close, then the officer's bulletin and the fact sheet read by code | Facts come from the source |
    | 0:45–1:20 | Gemini Nano drafts on the laptop; the checker blocks an invented "severe", and the retry passes | On-device AI, and why checking matters |
    | 1:20–1:41 | The officer approves and the alert lands on the phone; the cloud translates into Filipino and Cebuano, and the phone gets both tabs | Cloud for what Nano can't do |
@@ -347,7 +347,7 @@ Every state shows an icon and a word, never colour alone. The mockups' grey seco
    - [x] README covers the value proposition, setup, testing instructions, and the AI coding tools used. It also states that no pre-existing code was reused
    - [x] App Check enforced (AI Logic and Firestore), with debug-token steps for running locally
    - [ ] Hosted URL that is free, needs no login for residents, gives judges a test officer login, and stays up until Dec 16
-   - [x] Video under 3 minutes, public on YouTube, in English (https://youtu.be/UkLjQiB6dEI)
+   - [x] Video under 3 minutes, public on YouTube, in English (https://youtu.be/2yxaSCQIqFM)
    - [ ] Text description: features, how Firebase AI Logic is used, value proposition, and what was built during the contest (all of it)
    - [ ] Platform selected: Web (Chrome)
    - [ ] No keys, secrets or personal data in the repo, form or testing instructions
